@@ -1,7 +1,3 @@
-Aquí tienes un borrador para la wiki sobre las reglas de trabajo con Git y el uso de ramas siguiendo el patrón `feature/[CÓDIGO DE LA INCIDENCIA EN JIRA]`, junto con el flujo de trabajo basado en Gitflow:
-
----
-
 # Reglas para el uso de ramas y commits en Git
 
 ## Estructura de Ramas
@@ -82,9 +78,3 @@ Todos los commits deben incluir el código de la incidencia correspondiente, seg
    git branch -d feature/JIRA-1234
    git push origin --delete feature/JIRA-1234
    ```
-
----
-
-Con estas reglas, se asegura la consistencia en el manejo de ramas y commits, facilitando el rastreo de incidencias y la colaboración en equipo.
-
-Si necesitas ajustes o más detalles, ¡avísame!
