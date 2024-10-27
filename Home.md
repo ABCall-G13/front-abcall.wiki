@@ -1,4 +1,4 @@
-# Reglas para el uso de ramas y commits en Git
+# Reglas para el uso de ramas/commits - Estrategia Versionamiento
 
 ## Estructura de Ramas
 
