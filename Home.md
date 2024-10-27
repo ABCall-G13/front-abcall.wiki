@@ -78,3 +78,13 @@ Todos los commits deben incluir el código de la incidencia correspondiente, seg
    git branch -d feature/JIRA-1234
    git push origin --delete feature/JIRA-1234
    ```
+
+## Estrategia de Versionamiento
+Se hará uso de un versionamiento Semántico el cual consiste de tres etiquetas major, minor y patch
+
+Major: Gran cambio en la aplicación implementación de varias funcionalidades
+Minor: Implementación de funcionalidades intermedias
+Patch: Correcciones / ajustes
+
+![image](https://github.com/user-attachments/assets/f7f192c7-2491-41f1-9299-682b524178eb)
+
