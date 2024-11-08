@@ -1,3 +1,3 @@
 ## APK V1.3.0:
 
-D:\abcall-repository-app\android\app\build\outputs\apk\debug\abcall-app-v1.3.0.apk
+[APK](https://uniandes-my.sharepoint.com/:u:/g/personal/c_wilchesv_uniandes_edu_co/EYEV7U3h6h9Kho7o3nf74TMB8C-CcF74i1gqfYufJit-Ew?e=LJAXIG)
