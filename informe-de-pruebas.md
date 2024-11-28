@@ -6,3 +6,6 @@
 * [Pruebas Escalabilidad y Rendimiento](https://github.com/user-attachments/files/17939417/Pruebas.Escalabilidad.y.Rendimiento.pdf)
 
 * [Pruebas de seguridad](https://github.com/user-attachments/files/17940917/Pruebas.de.seguridad.pdf)
+
+* [Pruebas de integridad.pdf](https://github.com/user-attachments/files/17943026/Pruebas.de.integridad.pdf)
+
